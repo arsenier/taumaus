@@ -28,7 +28,6 @@ struct HAL_Input
     uint8_t serial_tx[64];
 };
 
-
 struct KINEMATICS_Output
 {
     float odom_S_m;
@@ -45,7 +44,6 @@ struct KINEMATICS_Input
     bool odom_reset;
 };
 
-
 struct ELEMENTAL_BEHAVIOURS_Output
 {
     bool is_finished;
@@ -56,5 +54,3 @@ struct ELEMENTAL_BEHAVIOURS_Input
     uint8_t required_behaviour;
     bool start_new_behaviour;
 };
-
-
