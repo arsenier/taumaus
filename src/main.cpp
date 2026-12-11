@@ -1,27 +1,22 @@
 #include <Arduino.h>
 
-#include "drivers/driver_manager.hpp"
+#include "Types.h"
+// #include "drivers/driver_manager.hpp"
 
-void setup()
-{
-  drivers::init();
+void setup() {
+  // drivers::init();
 
   Serial.begin(115200);
 }
 
-void loop()
-{
-  drivers::motor_left.set_voltage(0.0);
-  drivers::motor_right.set_voltage(0.0);
-
-  drivers::encoder_left.tick();
-  drivers::encoder_right.tick();
-
-  Serial.print("Left encoder: ");
-  Serial.print(drivers::encoder_left.phi_rad);
-  Serial.print(" rad, Right encoder: ");
-  Serial.print(drivers::encoder_right.phi_rad);
-  Serial.print(" rad, Battery voltage: ");
-  Serial.println(drivers::battery_volts_driver.get_volts());
-  delay(100);
+void loop() {
+  // smart_delay();
+  //
+  // HAL_Output hal_output = hal_sense();
+  // KINEMATICS_Output ktx_output = ktx_sense(hal_output);
+  // ELEMENTAL_BEHAVIOURS_Output elb_output = elb_sense(ktx_output);
+  // ELEMENTAL_BEHAVIOURS_Input elb_input = hlogic_plan(hal_output, ktx_output, elb_output);
+  // KINEMATICS_Input ktx_input = elb_plan(hal_output, ktx_output, elb_input);
+  // HAL_Input hal_input = ktx_plan(ktx_input);
+  // hal_act(hal_input);
 }
